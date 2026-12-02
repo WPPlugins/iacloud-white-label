@@ -1,0 +1,664 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the White Label by iacloud package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: White Label by iacloud\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 18:44+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: includes/class-admin-page.php:59 includes/class-admin-page.php:60
+#: includes/class-admin-page.php:170
+msgid "White Label"
+msgstr ""
+
+#: includes/class-admin-page.php:78
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin-page.php:115 includes/class-admin-page.php:407
+msgid "Choose image"
+msgstr ""
+
+#: includes/class-admin-page.php:116
+msgid "Use this image"
+msgstr ""
+
+#: includes/class-admin-page.php:117
+msgid "Use an image…"
+msgstr ""
+
+#: includes/class-admin-page.php:118
+msgid "Original icon"
+msgstr ""
+
+#: includes/class-admin-page.php:119
+msgid "Delete this role? This cannot be undone."
+msgstr ""
+
+#: includes/class-admin-page.php:137
+msgid "Login screen"
+msgstr ""
+
+#: includes/class-admin-page.php:138
+msgid "Admin look"
+msgstr ""
+
+#: includes/class-admin-page.php:139
+msgid "Menus"
+msgstr ""
+
+#: includes/class-admin-page.php:149 includes/class-admin-page.php:265
+msgid "Who sees everything"
+msgstr ""
+
+#: includes/class-admin-page.php:152 includes/class-admin-page.php:173
+msgid "Pro"
+msgstr ""
+
+#: includes/class-admin-page.php:171
+msgid "Your brand in the WordPress admin, and a clean panel for your clients."
+msgstr ""
+
+#: includes/class-admin-page.php:173
+msgid "Free"
+msgstr ""
+
+#: includes/class-admin-page.php:191
+msgid "Login screen with your brand"
+msgstr ""
+
+#: includes/class-admin-page.php:193
+msgid "Use my brand on the login screen"
+msgstr ""
+
+#: includes/class-admin-page.php:194
+msgid "Logo"
+msgstr ""
+
+#: includes/class-admin-page.php:194
+msgid "PNG or SVG with a transparent background works best."
+msgstr ""
+
+#: includes/class-admin-page.php:195
+#: includes/pro/class-design__premium_only.php:59
+msgid "Logo height (px)"
+msgstr ""
+
+#: includes/class-admin-page.php:196
+msgid "Background color"
+msgstr ""
+
+#: includes/class-admin-page.php:197
+msgid "Background image"
+msgstr ""
+
+#: includes/class-admin-page.php:197
+msgid "Optional. It covers the whole screen."
+msgstr ""
+
+#: includes/class-admin-page.php:198
+msgid "The logo links to this website (instead of WordPress.org)"
+msgstr ""
+
+#: includes/class-admin-page.php:200
+msgid "The login button uses the accent color from the \"Admin look\" tab."
+msgstr ""
+
+#: includes/class-admin-page.php:203
+#: includes/pro/class-design__premium_only.php:74
+msgid "Preview"
+msgstr ""
+
+#: includes/class-admin-page.php:206
+msgid "Log In"
+msgstr ""
+
+#: includes/class-admin-page.php:208
+msgid "Open the real login screen (save first)"
+msgstr ""
+
+#: includes/class-admin-page.php:215
+msgid "Colors"
+msgstr ""
+
+#: includes/class-admin-page.php:217
+msgid "Accent color"
+msgstr ""
+
+#: includes/class-admin-page.php:217
+msgid ""
+"Buttons, links and the active menu item. Leave empty to keep the WordPress "
+"colors."
+msgstr ""
+
+#: includes/class-admin-page.php:218
+msgid "Side menu and toolbar background"
+msgstr ""
+
+#: includes/class-admin-page.php:218
+msgid "Light or dark: the text color adapts automatically."
+msgstr ""
+
+#: includes/class-admin-page.php:222
+msgid "Toolbar and footer"
+msgstr ""
+
+#: includes/class-admin-page.php:224
+msgid "Remove the WordPress logo from the toolbar"
+msgstr ""
+
+#: includes/class-admin-page.php:225
+msgid "Toolbar icon"
+msgstr ""
+
+#: includes/class-admin-page.php:225
+msgid ""
+"Replaces the house icon next to the site name. A square PNG or SVG works "
+"best."
+msgstr ""
+
+#: includes/class-admin-page.php:226
+msgid "Remove the search button (Ctrl+K) from the toolbar (except for you)"
+msgstr ""
+
+#: includes/class-admin-page.php:227
+msgid "Remove the \"+ New\" button from the toolbar (except for you)"
+msgstr ""
+
+#: includes/class-admin-page.php:228
+msgid "Hide the toolbar on the public website (except for you)"
+msgstr ""
+
+#: includes/class-admin-page.php:229
+msgid "Footer text"
+msgstr ""
+
+#: includes/class-admin-page.php:229
+msgid ""
+"For example: \"Website made by Your Agency\". Links allowed. Empty = "
+"WordPress default."
+msgstr ""
+
+#: includes/class-admin-page.php:230
+msgid "Hide the WordPress version in the footer"
+msgstr ""
+
+#: includes/class-admin-page.php:246
+msgid "Hide menus"
+msgstr ""
+
+#: includes/class-admin-page.php:247
+msgid ""
+"Ticked menus disappear for everyone except the people in \"Who sees "
+"everything\". The Dashboard and the user profile are always kept."
+msgstr ""
+
+#: includes/class-admin-page.php:248
+msgid ""
+"You will keep seeing these menus because you are in \"Who sees everything\": "
+"in your menu they appear greyed out with this icon. To see the panel as your "
+"client does, log in with their user."
+msgstr ""
+
+#: includes/class-admin-page.php:266
+msgid ""
+"These administrators always see the full WordPress admin. Everything you "
+"hide applies to everyone else, including other administrators (handy when "
+"your client has an administrator account)."
+msgstr ""
+
+#: includes/class-admin-page.php:274
+msgid "White Label by iacloud Pro"
+msgstr ""
+
+#: includes/class-admin-page.php:275
+msgid "Everything in the free version, plus:"
+msgstr ""
+
+#: includes/class-admin-page.php:277
+msgid ""
+"Hide menus per user role, and block them for real (also by direct link)."
+msgstr ""
+
+#: includes/class-admin-page.php:278
+msgid ""
+"\"View as\": see the admin exactly as your client sees it, without logging "
+"out."
+msgstr ""
+
+#: includes/class-admin-page.php:279
+msgid "Rename menus and change their icons."
+msgstr ""
+
+#: includes/class-admin-page.php:280
+msgid ""
+"Create your own roles (for example \"Client\") and choose what they can do."
+msgstr ""
+
+#: includes/class-admin-page.php:281
+msgid "App design: modern look, your logo in the side menu and a live preview."
+msgstr ""
+
+#: includes/class-admin-page.php:282
+msgid "\"Client mode\" in one click: a clean panel ready to hand over."
+msgstr ""
+
+#: includes/class-admin-page.php:283
+msgid ""
+"Your own Dashboard: welcome box and removal of other plugins' widgets and "
+"notices."
+msgstr ""
+
+#: includes/class-admin-page.php:284
+msgid "Send each role to its own page after logging in."
+msgstr ""
+
+#: includes/class-admin-page.php:285
+msgid "Hide this plugin from everyone else."
+msgstr ""
+
+#: includes/class-admin-page.php:286
+msgid "Export and import your settings to brand all your websites in a minute."
+msgstr ""
+
+#: includes/class-admin-page.php:288
+msgid "See Pro"
+msgstr ""
+
+#: includes/class-admin-page.php:294
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-admin-page.php:408
+msgid "Remove"
+msgstr ""
+
+#: includes/class-admin-page.php:426
+msgid "No menus found."
+msgstr ""
+
+#: includes/class-admin-page.php:489
+msgid "(you)"
+msgstr ""
+
+#: includes/class-admin-page.php:493
+msgid ""
+"If you lose access, add define( 'IACWL_UNLOCK', true ); to wp-config.php and "
+"every administrator will see everything again."
+msgstr ""
+
+#: includes/modules/class-menus.php:164
+msgid "Hidden for everyone else"
+msgstr ""
+
+#: includes/pro/class-design__premium_only.php:38
+msgid "App design"
+msgstr ""
+
+#: includes/pro/class-design__premium_only.php:54
+msgid "Make WordPress look like your own app"
+msgstr ""
+
+#: includes/pro/class-design__premium_only.php:56
+msgid "Modern design: rounded menu, soft cards and buttons"
+msgstr ""
+
+#: includes/pro/class-design__premium_only.php:57
+msgid "Rounded corners (px)"
+msgstr ""
+
+#: includes/pro/class-design__premium_only.php:58
+msgid "Logo at the top of the side menu"
+msgstr ""
+
+#: includes/pro/class-design__premium_only.php:58
+msgid ""
+"A wide logo with a transparent background works best. For a dark menu, use a "
+"light logo."
+msgstr ""
+
+#: includes/pro/class-design__premium_only.php:61
+msgid ""
+"The colors and the toolbar icon are in the \"Admin look\" tab. The preview "
+"shows all of it together."
+msgstr ""
+
+#: includes/pro/class-design__premium_only.php:93
+msgid "It changes as you edit. Save to apply it to the real admin."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:60
+msgid "Per role"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:61
+msgid "Dashboard"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:62
+msgid "Advanced"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:87
+msgid "Hide menus per role"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:88
+msgid ""
+"Added to the menus hidden for everyone. It never applies to the people in "
+"\"Who sees everything\"."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:102
+msgid "Block hidden pages for real (also when opened by direct link)"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:105
+msgid "Menu names and icons"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:106
+msgid ""
+"Leave the name empty to keep the original one. Click an icon to change it. "
+"Applies to everyone."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:125
+msgid "Change icon"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:138
+msgid "A clean Dashboard"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:140
+msgid "Remove all Dashboard boxes (WordPress and other plugins)"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:141
+msgid "Hide notices and update messages from WordPress and other plugins"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:142
+msgid ""
+"Hide the \"Screen Options\" and \"Help\" tabs at the top of every screen"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:144
+msgid ""
+"Only for people outside \"Who sees everything\": you keep seeing everything."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:147
+msgid "Welcome box"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:149
+msgid "Show my welcome box on the Dashboard"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:150
+msgid "Title"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:153
+msgid "Content"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:165
+msgid "For example: how to contact you, video tutorials or quick links."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:173
+msgid "Page after logging in"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:174
+msgid "Address inside this website. Empty = WordPress default."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:192
+msgid "Discretion"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:193
+msgid ""
+"Hide this plugin (settings and plugins list) from everyone outside \"Who "
+"sees everything\""
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:207
+msgid "Client mode"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:208
+msgid ""
+"In one click: hides technical menus (plugins, appearance, tools, settings, "
+"users), blocks them, cleans the Dashboard, notices and the Screen Options "
+"and Help tabs, and removes the WordPress logo. You can fine-tune it "
+"afterwards."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:212
+msgid "Apply client mode"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:216
+msgid "Export and import"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:217
+msgid ""
+"Copy the same branding to all your websites. \"Who sees everything\" is not "
+"exported."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:221
+msgid "Download settings"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:227
+msgid "Import"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:481
+msgid "Sorry, you are not allowed to access this page."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:482
+msgid "Not available"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:486
+msgid "Back to the Dashboard"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:545
+msgid "Welcome"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:611
+#: includes/pro/class-roles__premium_only.php:224
+#: includes/pro/class-view-as__premium_only.php:121
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:701
+msgid "Client mode applied. Review the hidden menus below."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:702
+msgid "Settings imported."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:703
+msgid "That file is not a valid White Label settings file."
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:37
+msgid "Roles"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:48
+msgid "Write and publish posts"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:49
+msgid "Edit and delete other people's posts"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:50
+msgid "Create and edit pages"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:51
+msgid "Manage categories and tags"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:52
+msgid "Upload images and files"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:53
+msgid "Moderate comments"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:54
+msgid "Change the theme, menus and widgets"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:55
+msgid "Activate and deactivate plugins"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:56
+msgid "Manage users"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:57
+msgid "Import and export content"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:58
+msgid "Change the website settings"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:93
+msgid "Create a role"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:94
+msgid ""
+"For example \"Client\" or \"Shop manager\". Start from a similar role and "
+"then choose what it can do."
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:98
+#: includes/pro/class-roles__premium_only.php:130
+msgid "Name"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:100
+msgid "Based on"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:102
+msgid "Nothing (only the Dashboard and the profile)"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:107
+msgid "Create role"
+msgstr ""
+
+#. translators: %d: number of users.
+#: includes/pro/class-roles__premium_only.php:121
+#: includes/pro/class-roles__premium_only.php:184
+#, php-format
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/pro/class-roles__premium_only.php:133
+msgid "What this role can do"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:135
+msgid "See the Dashboard and edit their profile"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:141
+msgid "Save role"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:143
+msgid "View as this role"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:152
+msgid "Move its users to"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:164
+msgid "Delete role"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:170
+msgid "WordPress roles"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:171
+msgid ""
+"These come with WordPress or with other plugins: they are not changed or "
+"deleted here. You can hide menus for them in the \"Per role\" tab."
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:188
+#: includes/pro/class-view-as__premium_only.php:185
+msgid "View as"
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:349
+msgid "Role created. Now choose what it can do."
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:350
+msgid "Role saved."
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:351
+msgid "Role deleted."
+msgstr ""
+
+#: includes/pro/class-roles__premium_only.php:352
+msgid "That could not be done. Check the name and try again."
+msgstr ""
+
+#. translators: %s: role name.
+#: includes/pro/class-view-as__premium_only.php:163
+#: includes/pro/class-view-as__premium_only.php:234
+#, php-format
+msgid "Viewing as: %s"
+msgstr ""
+
+#: includes/pro/class-view-as__premium_only.php:172
+#: includes/pro/class-view-as__premium_only.php:235
+msgid "Back to my view"
+msgstr ""
+
+#. translators: Administrator role, but without "Who sees everything".
+#: includes/pro/class-view-as__premium_only.php:207
+msgid "Another administrator"
+msgstr ""
